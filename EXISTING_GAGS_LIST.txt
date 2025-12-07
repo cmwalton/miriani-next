@@ -1,0 +1,104 @@
+====================================================================
+MIRIANI-NEXT EXISTING GAGS (Already Built Into Soundpack)
+====================================================================
+
+This is a comprehensive list of messages that are ALREADY gagged by
+the soundpack (regardless of the new gag levels system).
+
+Most of these are controlled by the "Reduce spam by gagging flavored
+text" option in the config menu (Spam and Gag Filters).
+
+--------------------------------------------------------------------
+BASIC GAGS (from gags.lua)
+--------------------------------------------------------------------
+- Horizontal line separators (---)
+- "You make a selection on a [X] Lore computer."
+- "You peer [direction] and see..."
+- "The starship vibrates violently as it nears the wormhole's event horizon."
+- "LoreTech Personal Lore Computer - [X]"
+- "The windows automatically dim as gate after gate becomes visible..."
+- "You are suddenly jarred as the ship begins rapid deceleration."
+- "The mild vibration of acceleration eases off..." (landing)
+- "You hear the sounds of strained metal as the starship travels through the wormhole."
+- "The starship shakes violently as it continues through the wormhole."
+- Keep-alive protocol messages
+
+--------------------------------------------------------------------
+SHIP MOVEMENT & OPERATIONS (from ship.lua)
+--------------------------------------------------------------------
+- "You hear a thunk as a salvaging line is deployed into space. You watch as..."
+- "You hear [X] thunks as salvage lines are simultaneously deployed into space."
+- "A mechanical groan permeates the room as a heavy blast door..."
+- "A mechanical groan gradually subsides as the blast door..."
+- "The deck beneath you vibrates slightly as the relativity drive begins accelerating..."
+- "The sounds of the relativity drive slowly cease as the starship comes to a halt."
+- "The experience abruptly ends as the starship exits from the companion jumpgate..."
+- "You hear a mechanical whine as the ship's solar panels orient themselves..."
+- "A bright flash of blue light floods the room as the starship travels through the wormhole."
+- "There is a brilliant flash of blue light as the ship emerges on the other side..."
+- "The sound of the relativity drive echoes through the room as it propels the ship..."
+- "The sounds of the relativity drive calm as the starship completes its final maneuver..."
+- "You feel the sudden pull of acceleration as the starship's relativity drive kicks in..."
+- Many other ship movement flavor texts
+
+--------------------------------------------------------------------
+COMBAT (from combat.lua)
+--------------------------------------------------------------------
+- Weapon firing messages (with sounds)
+- Hit confirmations for various weapons
+- Sector combat messages (if enabled in options)
+- Weapon status updates
+- Combat computer announcements
+- Damage reports
+- Many combat flavor texts
+
+--------------------------------------------------------------------
+COMMUNICATIONS (from communication.lua)
+--------------------------------------------------------------------
+- Channel transmission confirmations
+- Private message sends
+- Broadcast confirmations
+- Communication device status messages
+- Various "You transmit..." messages (replaced with sounds)
+
+--------------------------------------------------------------------
+COMPUTER & SCANNING (from computer.lua)
+--------------------------------------------------------------------
+- Computer calculation messages
+- Scan initiation messages
+- Computer processing confirmations
+
+--------------------------------------------------------------------
+ARCHAEOLOGY (from archaeology.lua)
+--------------------------------------------------------------------
+- Artifact scanning messages
+- Dig site processing
+- Artifact retrieval confirmations
+
+--------------------------------------------------------------------
+ASTEROID MINING (from asteroid_mining.lua)
+--------------------------------------------------------------------
+- Mining operation confirmations
+- Resource extraction messages
+
+--------------------------------------------------------------------
+VEHICLES (from vehicles.lua)
+--------------------------------------------------------------------
+- Vehicle movement confirmations
+- ACV and salvager operations
+- Vehicle status updates
+
+--------------------------------------------------------------------
+OTHER ACTIVITIES
+--------------------------------------------------------------------
+- Hauling confirmations
+- Planetary mining operations
+- Device interactions
+- Market transactions
+- Various RP shenanigans
+
+====================================================================
+NOTE: The new GAG LEVELS system (see GAG_LEVELS_GUIDE.txt) adds
+ADDITIONAL gags on top of these, specifically for debris salvaging
+and movement spam that wasn't previously gagged.
+====================================================================

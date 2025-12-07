@@ -341,6 +341,16 @@ show_paralyzed(roundtime, stuntime)
 
   <alias
    enabled="y"
+   name="gag_level_alias"
+   match="^next:gag(?:level)? (off|none|beginner|intermediate|advanced|expert)$"
+   regexp="y"
+   send_to="12"
+  >
+  <send>set_gag_level("%1")</send>
+  </alias>
+
+  <alias
+   enabled="y"
    name="fsounds_alias"
    match="^fsounds$"
    regexp="y"
@@ -669,6 +679,15 @@ if config:get_option("reset_counters_on_startup").value == "yes" then
   -- check for minimal mode.
   if (GetVariable("minimal_mode") == "1") then
     toggle_minimal_groups(0)
+  end -- if
+
+  -- Initialize gag level on startup
+  local saved_gag_level = GetVariable("gag_level")
+  if saved_gag_level then
+    set_gag_level(saved_gag_level)
+  else
+    -- Default to "off" (show all text) for new users
+    set_gag_level("off")
   end -- if
 
   -- Set up tab accelerators based on current option
@@ -1045,6 +1064,44 @@ function toggle_minimal_groups(minimal_mode)
     EnableGroup(v, minimal_mode)
   end -- for
   end -- toggle_minimal_groups
+
+-- Enhanced Gag Level System
+function set_gag_level(level)
+  -- Disable all gag level groups first
+  EnableGroup("gag_beginner", false)
+  EnableGroup("gag_intermediate", false)
+  EnableGroup("gag_advanced", false)
+  EnableGroup("gag_expert", false)
+
+  -- Store the current level
+  SetVariable("gag_level", level)
+
+  -- Enable appropriate groups based on level
+  if level == "beginner" then
+    EnableGroup("gag_beginner", true)
+    notify("info", "Gag level set to Beginner: Only hiding pure flavor text.")
+  elseif level == "intermediate" then
+    EnableGroup("gag_beginner", true)
+    EnableGroup("gag_intermediate", true)
+    notify("info", "Gag level set to Intermediate: Hiding flavor text and routine confirmations.")
+  elseif level == "advanced" then
+    EnableGroup("gag_beginner", true)
+    EnableGroup("gag_intermediate", true)
+    EnableGroup("gag_advanced", true)
+    notify("info", "Gag level set to Advanced: Hiding almost everything except important results.")
+  elseif level == "expert" then
+    EnableGroup("gag_beginner", true)
+    EnableGroup("gag_intermediate", true)
+    EnableGroup("gag_advanced", true)
+    EnableGroup("gag_expert", true)
+    notify("info", "Gag level set to Expert: Sound-only mode (VIPMUD-style). Only critical alerts visible.")
+  elseif level == "off" or level == "none" then
+    -- All groups disabled (done above), show all text
+    notify("info", "Gag level set to Off: Showing all output text.")
+  else
+    notify("important", "Invalid gag level. Use: off, beginner, intermediate, advanced, or expert.")
+  end
+end -- set_gag_level
 
 function initialize_audio()
 

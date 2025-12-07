@@ -1,0 +1,18 @@
+# Updater Exclusions
+# This file lists paths that the updater will NEVER touch.
+# These are typically user configuration files and data.
+#
+# Lines starting with # are comments.
+# One path per line.
+# Paths are relative to the installation directory.
+#
+# DO NOT delete this file unless you want the updater to
+# potentially overwrite your configuration!
+
+# MUSHclient configuration files
+mushclient.ini
+mushclient_prefs.sqlite
+
+# World configuration files (*.mcl files in worlds directory)
+worlds/*.mcl
+

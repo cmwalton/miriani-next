@@ -26,6 +26,7 @@ local namespace = {
   "misc", -- misc triggers without any specific categorization
   "market", -- tradesman market procedures
   "gags", -- text throttle
+  "gag_levels", -- Enhanced gag levels system (beginner/intermediate/advanced/expert)
   "ship", -- starship-related procedures
   "computer", -- Starship computer
   "combat", -- combat procedures

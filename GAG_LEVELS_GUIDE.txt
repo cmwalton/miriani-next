@@ -1,0 +1,84 @@
+====================================================================
+MIRIANI-NEXT ENHANCED GAG LEVELS SYSTEM
+====================================================================
+
+This enhanced version of Miriani-Next includes a new multi-level gagging
+system that lets you choose how much output text to see while debris
+salvaging and flying around.
+
+--------------------------------------------------------------------
+HOW TO USE
+--------------------------------------------------------------------
+
+METHOD 1: Use the command alias
+Type one of these commands in-game:
+
+  next:gag off          - Show all output text (default)
+  next:gag beginner     - Hide only pure flavor text
+  next:gag intermediate - Hide flavor + routine confirmations
+  next:gag advanced     - Hide almost everything except results
+  next:gag expert       - VIPMUD-style sound-only mode
+
+METHOD 2: Use the config menu
+1. Type: conf (or next:config)
+2. Select: 7 (Spam and Gag Filters)
+3. Find the "Output gag level" option
+4. Cycle through the levels
+
+--------------------------------------------------------------------
+WHAT EACH LEVEL HIDES
+--------------------------------------------------------------------
+
+OFF (Default):
+  - Shows all text
+  - Best for new players learning the game
+
+BEGINNER:
+  - Hides: Repetitive flavor text like:
+    * "You detect a faint thrumming as the ship reorients itself."
+    * "The gentle hum of the ship's engines momentarily amplifies..."
+    * "You hear the occasional ping of objects impacting the hull..."
+    * "You watch as the salvage lines slowly wind their way..."
+
+  - Shows: All confirmations, results, and important messages
+
+INTERMEDIATE:
+  - Hides everything from Beginner, PLUS:
+    * "You instruct the computer to begin scanning for debris."
+    * "Salvage line energy emitters linked. Beginning salvage sweep..."
+    * "A destination appears on the ship's navigation controls..."
+    * "The computer reports the starship is headed for..."
+
+  - Shows: Results (what debris you found), errors, alerts
+
+ADVANCED:
+  - Hides almost everything
+  - Shows: Only debris results and edge cases
+  - Good for experienced players who know the routine
+
+EXPERT (Sound-Only, VIPMUD-style):
+  - Hides EVERYTHING including results
+  - Shows: Only critical alerts (fuzzy creatures, errors)
+  - You rely completely on sounds to know what's happening
+  - Most immersive experience for experienced players
+
+--------------------------------------------------------------------
+NOTES
+--------------------------------------------------------------------
+
+- Your gag level is saved and will be remembered when you restart
+- You can change levels at any time
+- The gag level works independently of the "gag flavor text" option
+- Critical alerts (like fuzzy creatures) are NEVER gagged, even on Expert
+
+--------------------------------------------------------------------
+CUSTOMIZATION
+--------------------------------------------------------------------
+
+If you want to add more messages to be gagged or change which level
+they're gagged at, edit:
+  lua/miriani/scripts/gag_levels.lua
+
+The file is well-commented and organized by gag level.
+
+====================================================================

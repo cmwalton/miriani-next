@@ -25,6 +25,7 @@ local options = {
   follow_interrupt = {descr="Interrupt speech when following.", value="no", group="screen reader", type="bool"},
   follow_direction_sounds = {descr="Play direction sounds when following or being dragged.", value="no", group="general", type="bool"},
   friendly_combat = {descr="Gag friendly (non-praelor) sector combat messages.", value="no", group="gags", type="bool"},
+  gag_level = {descr="Output gag level (beginner: minimal gagging, expert: sound-only).", value="off", group="gags", type="enum", options={"off", "beginner", "intermediate", "advanced", "expert"}, action="set_gag_level"},
   pa_interrupt = {descr="Interrupt speech for public address (PA) messages.", value="no", group="screen reader", type="bool"},
   praelor_interrupt = {descr="Interrupt speech when detecting insectoid activity.", value="no", group="screen reader", type="bool"},
   scan_interrupt = {descr="Interrupt speech for scan coordinates.", value="starships", group="screen reader", type="enum", options={"starships", "everything", "off"}},
