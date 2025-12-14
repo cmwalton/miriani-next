@@ -121,8 +121,9 @@ scan_buffer = {descr="Starship Scans", value="yes", group="buffers", type="bool"
   hyperlink_foreground_color = {descr="Hyperlink foreground:", value=8388736, group="colors", type="function", action="return PickColour(-1)", read="return(RGBColourToName)"},
   hyperlink_background_color = {descr="Hyperlink background:", value=16777215, group="colors", type="function", action="return PickColour(-1)", read="return(RGBColourToName)"},
 
-
-
+  -- Directional Audio Features --
+  directional_exits = {descr="Play directional sounds for room exits.", value="no", group="directional_audio", type="bool"},
+  directional_movement = {descr="Pan sounds when people enter/leave based on direction.", value="no", group="directional_audio", type="bool"},
 
 } -- options
 
@@ -141,7 +142,8 @@ local group_metadata = {
   {key = "colors", title = "Color Customization", order = 10},
   {key = "audio groups", title = "Toggle Sound Categories", order = 11},
   {key = "sound variants", title = "Sound Variants", order = 12},
-  {key = "developer", title = "Developer Options", order = 13},
+  {key = "directional_audio", title = "Directional Audio (Spatial Sound)", order = 13},
+  {key = "developer", title = "Developer Options", order = 14},
 } -- group_metadata
 
 return {
