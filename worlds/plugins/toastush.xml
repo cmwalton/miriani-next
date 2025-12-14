@@ -1448,9 +1448,48 @@ function playstep()
     return 1
   end -- if
 
-  -- play sound if environment is station 
+  -- play sound if environment is station
   if environment.name == "station" then
-    mplay ("steps/station")
+    -- Check for specific room types on stations
+    local residential = {"apartment", "residence", "living", "bedroom", "kitchen", "bathroom", "foyer", "den", "study", "home"}
+    local medical = {"hospital", "clinic", "medical", "infirmary", "sickbay"}
+    local office = {"office", "reception", "waiting", "lobby"}
+    local industrial = {"cargo", "warehouse", "storage", "hangar", "maintenance", "engineering", "factory"}
+
+    -- Residential areas use softer planet indoor sounds
+    for _, keyword in ipairs(residential) do
+      if string.find(string.lower(room), keyword) then
+        mplay("steps/planet/indoors")
+        return 1
+      end
+    end
+
+    -- Medical facilities use planet indoor sounds (quieter, more respectful)
+    for _, keyword in ipairs(medical) do
+      if string.find(string.lower(room), keyword) then
+        mplay("steps/planet/indoors")
+        return 1
+      end
+    end
+
+    -- Offices use planet indoor sounds
+    for _, keyword in ipairs(office) do
+      if string.find(string.lower(room), keyword) then
+        mplay("steps/planet/indoors")
+        return 1
+      end
+    end
+
+    -- Industrial/cargo areas use starship sounds (echoey, metal)
+    for _, keyword in ipairs(industrial) do
+      if string.find(string.lower(room), keyword) then
+        mplay("steps/starship")
+        return 1
+      end
+    end
+
+    -- Default station sounds
+    mplay("steps/station")
     return 1
   end -- if
 
