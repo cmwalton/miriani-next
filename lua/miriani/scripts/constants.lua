@@ -54,7 +54,47 @@ constants.rooms = {
     security = "security",
     lp = "landingpad",
 
-  }, -- station
+    -- Residential ambiances
+    apartment = "stateroom",
+    residence = "stateroom",
+    house = "stateroom",
+    home = "stateroom",
+    living = "stateroom",
+    bedroom = "stateroom",
+    kitchen = "stateroom",
+    bathroom = "stateroom",
+    foyer = "stateroom",
+    den = "stateroom",
+    study = "stateroom",
+
+    -- Medical ambiances
+    medical = "medical",
+    hospital = "medical",
+    clinic = "medical",
+    infirmary = "medical",
+
+    -- Natural features
+    cave = "cave",
+    cavern = "cave",
+    grotto = "cave",
+    lake = "lake",
+    pond = "lake",
+    river = "indoorRiver",
+    stream = "indoorRiver",
+
+    -- Commercial/office
+    shop = "planet_unknown",
+    store = "planet_unknown",
+    market = "planet_unknown",
+    office = "stateroom",
+    reception = "stateroom",
+    lobby = "stateroom",
+
+    -- Storage/industrial
+    storage = "storage",
+    warehouse = "storage",
+    cargo = "storage",
+  }, -- planet
 
   station = {
     garage = "garage",
@@ -65,7 +105,48 @@ constants.rooms = {
     security = "security",
     lp = "landingpad",
 
-  }, -- planet
+    -- Residential ambiances
+    apartment = "stateroom",
+    residence = "stateroom",
+    living = "stateroom",
+    bedroom = "stateroom",
+    kitchen = "stateroom",
+    bathroom = "stateroom",
+    foyer = "stateroom",
+    den = "stateroom",
+    study = "stateroom",
+
+    -- Medical ambiances
+    medical = "medical",
+    hospital = "medical",
+    clinic = "medical",
+    infirmary = "medical",
+    sickbay = "medical",
+
+    -- Corridor/hallway ambiances
+    corridor = "corridor",
+    hallway = "corridor",
+
+    -- Storage/cargo ambiances
+    storage = "storage",
+    cargo = "bay",
+    warehouse = "bay",
+    hangar = "bay",
+    maintenance = "eng",
+    engineering = "eng",
+
+    -- Commercial ambiances
+    shop = "station_unknown",
+    store = "station_unknown",
+    market = "station_unknown",
+    boutique = "station_unknown",
+
+    -- Office ambiances
+    office = "stateroom",
+    reception = "stateroom",
+    lobby = "stateroom",
+    waiting = "stateroom",
+  }, -- station
 
   room = {
 
